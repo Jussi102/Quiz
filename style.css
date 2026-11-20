@@ -22,7 +22,7 @@ body {
     background-color: rgba(63, 62, 63, 0.555);
     color: rgb(255, 255, 255);
     font-size: 2em;
-    padding: 20px;
+    padding: 10px;
 }
 
 /* MENU */
@@ -55,8 +55,7 @@ body {
 /* CATEGORY BOXES */
 
 .option1,
-.option2,
-.option3 {
+.option2{
     width: 300px;
     padding: 40px;
     border-radius: 25px;
@@ -83,15 +82,11 @@ body {
 
 /*idk.*/
 
-.option3 {
-    background-color: rgb(26, 26, 26);
-}
 
 /* BUTTONS */
 
 .option1 button,
-.option2 button,
-.option3 button {
+.option2 button {
     border-radius: 20px;
     padding: 15px;
     font-weight: bold;
@@ -104,8 +99,7 @@ body {
 /* BUTTON HOVER */
 
 .option1 button:hover,
-.option2 button:hover,
-.option3 button:hover {
+.option2 button:hover {
     transform: scale(1.1);
 }
 
@@ -129,8 +123,7 @@ body {
     }
 
     .option1,
-    .option2,
-    .option3 {
+    .option2{
         width: 75%;
     }
 }
