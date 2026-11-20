@@ -1,17 +1,16 @@
 
-body {
-    background-image: url("/images/wallpaper.webp");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
+* {
+    box-sizing: border-box;
+}
 
+body {
+    background-color: #15141b;
     min-height: 100vh;
     margin: 0;
     font-family: "Lato", sans-serif;
-
     display: flex;
     flex-direction: column;
+    color: white;
 }
 
 /* HEADER */
@@ -19,80 +18,120 @@ body {
 .header {
     text-align: center;
     margin: 0;
-    background-color: rgba(63, 62, 63, 0.555);
-    color: rgb(255, 255, 255);
+    background-color: #1d1b25;
+    color: white;
     font-size: 2em;
-    padding: 10px;
+    padding: 18px;
+    border-bottom: 1px solid #393344;
+}
+
+/* PAGE TITLE */
+
+h1 {
+    text-align: center;
+    font-size: 2em;
+    margin-top: 65px;
+    margin-bottom: 35px;
+    color: #ffffff;
 }
 
 /* MENU */
 
 .menu {
-    background: rgba(20, 5, 35, 0.85);
+    background-color: #24212e;
     width: 400px;
-    max-width: 80%;
-    padding: 40px;
-    border-radius: 15px;
+    max-width: 90%;
+    padding: 35px;
+    border: 1px solid #494052;
+    border-radius: 16px;
     text-align: center;
     color: white;
-
-    margin: 50px auto 30px;
+    margin: 45px auto 30px;
 }
 
 /* CATEGORY CONTAINER */
 
 .options {
-    margin-top: 40px;
     display: flex;
     justify-content: center;
     align-items: stretch;
-    gap: 30px;
+    gap: 35px;
     flex-wrap: wrap;
-
     padding: 20px;
+    margin-top: 0;
 }
 
 /* CATEGORY BOXES */
 
 .option1,
-.option2{
+.option2 {
     width: 300px;
-    padding: 40px;
-    border-radius: 25px;
+    min-height: 220px;
+    padding: 30px;
+    border-radius: 18px;
     text-align: center;
     color: white;
-    text-shadow: 0 3px 8px black;
+    text-shadow: 0 2px 6px black;
 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+
+    transition: transform 0.25s, box-shadow 0.25s;
 }
 
 /* GEOGRAPHY */
 
 .option1 {
-    background-image: url("/images/geographyy.avif");
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.35)),
+        url("/images/geographyy.avif");
 }
 
 /* HISTORY */
 
 .option2 {
-    background-image: url("/images/history.jpg");
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.35)),
+        url("/images/history.jpg");
 }
 
-/*idk.*/
+/* CARD HOVER */
 
+.option1:hover,
+.option2:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(145, 90, 220, 0.25);
+}
+
+/* CATEGORY TITLES */
+
+.option1 h2,
+.option2 h2 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
 
 /* BUTTONS */
 
 .option1 button,
 .option2 button {
-    border-radius: 20px;
-    padding: 15px;
+    border-radius: 25px;
+    padding: 12px 28px;
+    font-size: 1em;
     font-weight: bold;
-    border: 2px solid white;
-    background-color: rgba(255, 255, 255, 0.582);
-    transition: 0.4s;
+    border: none;
+    background-color: #a879e8;
+    color: white;
+    transition: 0.25s;
     cursor: pointer;
 }
 
@@ -100,30 +139,41 @@ body {
 
 .option1 button:hover,
 .option2 button:hover {
-    transform: scale(1.1);
+    background-color: #8954ce;
+    transform: scale(1.06);
 }
 
 /* FOOTER */
 
 .footer {
-    background-color: rgba(63, 62, 63, 0.555);
-    color: white;
+    background-color: #1d1b25;
+    color: #bcb7c8;
     text-align: center;
-    padding: 15px;
-
+    padding: 17px;
     margin-top: auto;
+    border-top: 1px solid #393344;
 }
 
 /* MOBILE */
 
 @media (max-width: 600px) {
-    .menu {
-        width: 75%;
-        padding: 25px;
+
+    .header {
+        font-size: 1.5em;
+    }
+
+    h1 {
+        font-size: 1.5em;
+        margin-top: 45px;
+    }
+
+    .options {
+        gap: 25px;
     }
 
     .option1,
-    .option2{
-        width: 75%;
+    .option2 {
+        width: 90%;
+        min-height: 190px;
     }
 }
