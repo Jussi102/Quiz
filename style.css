@@ -1,0 +1,136 @@
+
+body {
+    background-image: url("/images/wallpaper.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+    margin: 0;
+    font-family: "Lato", sans-serif;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+
+.header {
+    text-align: center;
+    margin: 0;
+    background-color: rgba(63, 62, 63, 0.555);
+    color: rgb(255, 255, 255);
+    font-size: 2em;
+    padding: 20px;
+}
+
+/* MENU */
+
+.menu {
+    background: rgba(20, 5, 35, 0.85);
+    width: 400px;
+    max-width: 80%;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+
+    margin: 50px auto 30px;
+}
+
+/* CATEGORY CONTAINER */
+
+.options {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+
+    padding: 20px;
+}
+
+/* CATEGORY BOXES */
+
+.option1,
+.option2,
+.option3 {
+    width: 300px;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    color: white;
+    text-shadow: 0 3px 8px black;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* GEOGRAPHY */
+
+.option1 {
+    background-image: url("/images/geographyy.avif");
+}
+
+/* HISTORY */
+
+.option2 {
+    background-image: url("/images/history.jpg");
+}
+
+/*idk.*/
+
+.option3 {
+    background-color: rgb(26, 26, 26);
+}
+
+/* BUTTONS */
+
+.option1 button,
+.option2 button,
+.option3 button {
+    border-radius: 20px;
+    padding: 15px;
+    font-weight: bold;
+    border: 2px solid white;
+    background-color: rgba(255, 255, 255, 0.582);
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+/* BUTTON HOVER */
+
+.option1 button:hover,
+.option2 button:hover,
+.option3 button:hover {
+    transform: scale(1.1);
+}
+
+/* FOOTER */
+
+.footer {
+    background-color: rgba(63, 62, 63, 0.555);
+    color: white;
+    text-align: center;
+    padding: 15px;
+
+    margin-top: auto;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .menu {
+        width: 75%;
+        padding: 25px;
+    }
+
+    .option1,
+    .option2,
+    .option3 {
+        width: 75%;
+    }
+}
