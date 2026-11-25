@@ -330,3 +330,54 @@ h1 {
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
+
+.quiz-timer {
+    max-width: 360px;
+    margin: 0 auto 24px;
+}
+
+.timer-text {
+    margin: 0 0 8px;
+    font-weight: bold;
+    color: #e7d8ff;
+}
+
+.timer-track {
+    height: 10px;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: #302c3d;
+}
+
+.timer-fill {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    background-color: #c298ff;
+}
+
+.timer-low .timer-fill {
+    background-color: #ffbf69;
+}
+
+.timer-low .timer-text {
+    color: #ffda9c;
+}
+
+.answers button.correct,
+.answers button.wrong {
+    opacity: 1;
+}
+
+#result {
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+#result.feedback-correct {
+    color: #a8f3bd;
+}
+
+#result.feedback-wrong {
+    color: #ffd3d8;
+}
