@@ -381,3 +381,46 @@ h1 {
 #result.feedback-wrong {
     color: #ffd3d8;
 }
+
+.option3 {
+    width: 300px;
+    min-height: 220px;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    color: white;
+    text-shadow: 0 2px 6px black;
+    background: linear-gradient(135deg, #44336b, #1d5b68);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.option3 button {
+    border-radius: 25px;
+    padding: 12px 28px;
+    font-size: 1em;
+    font-weight: bold;
+    border: none;
+    background-color: #a879e8;
+    color: white;
+    cursor: pointer;
+}
+
+.option3 button:hover {
+    background-color: #8954ce;
+    transform: scale(1.06);
+}
+
+.answers button.correct {
+    background-color: #236b43;
+    border-color: #39c878;
+}
+
+.answers button.wrong {
+    background-color: #792e36;
+    border-color: #e65c68;
+}
