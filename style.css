@@ -19,7 +19,17 @@ body {
     flex-direction: column;
     color: white;
 }
+/*Technology.html background*/
+body.technology {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.6)),
+        url(/images/technology-background.jpg);
 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
 /* HEADER */
 
 .header {
@@ -111,6 +121,7 @@ h1 {
         url("/images/history.jpg");
 }
 
+
 /* CARD HOVER */
 
 .option1:hover,
@@ -120,11 +131,16 @@ h1 {
 }
 
 /* CATEGORY TITLES */
-
 .option1 h2,
-.option2 h2 {
+.option2 h2,
+.option3 h2 {
     font-size: 1.8em;
     margin-bottom: 20px;
+    height: 3.6em;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 /* BUTTONS */
@@ -331,6 +347,8 @@ h1 {
     background-attachment: fixed;
 }
 
+
+
 .quiz-timer {
     max-width: 360px;
     margin: 0 auto 24px;
@@ -390,11 +408,20 @@ h1 {
     text-align: center;
     color: white;
     text-shadow: 0 2px 6px black;
-    background: linear-gradient(135deg, #44336b, #1d5b68);
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.35)),
+        url("/images/technology.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+
     border: 1px solid rgba(255, 255, 255, 0.2);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
 }
@@ -408,11 +435,13 @@ h1 {
     background-color: #a879e8;
     color: white;
     cursor: pointer;
+    transition: 0.3s;
 }
 
 .option3 button:hover {
     background-color: #8954ce;
     transform: scale(1.06);
+    transition: 0.3s;
 }
 
 .answers button.correct {
