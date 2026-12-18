@@ -6,7 +6,7 @@
 body {
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 1.2)),
-        url("images/kuvaaaaa.jpg");
+        url("kuvaaaaa.jpg");
 
     background-size: cover;
     background-position: center;
@@ -23,7 +23,7 @@ body {
 body.technology {
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.6)),
-        url(/images/technology-background.jpg);
+        url(technology-background.jpg);
 
     background-size: cover;
     background-position: center;
@@ -110,7 +110,7 @@ h1 {
 .option1 {
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.35)),
-        url("/images/geographyy.avif");
+        url("geographyy.avif");
 }
 
 /* HISTORY */
@@ -118,7 +118,7 @@ h1 {
 .option2 {
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.35)),
-        url("/images/history.jpg");
+        url("history.jpg");
 }
 
 
@@ -331,7 +331,7 @@ h1 {
 
 /* Geography background */
 .geography {
-    background-image: url("images/backgound-image.avif");
+    background-image: url("backgound-image.avif");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -340,7 +340,7 @@ h1 {
 
 /* History background */
 .history {
-    background-image: url("images/background-image.jpg");
+    background-image: url("background-image.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -411,7 +411,7 @@ h1 {
 
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.35)),
-        url("/images/technology.jpg");
+        url("technology.jpg");
 
     background-size: cover;
     background-position: center;
